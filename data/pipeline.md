@@ -1009,6 +1009,23 @@
 - [ ] https://www.builtinboston.com/job/lead-quality-engineer/9163587 | Replicant | Senior Software Engineer in Test | Remote ΓÇö Hiring Remotely in United States
 - [ ] https://www.builtinboston.com/job/qa-engineer/9770737 | Neuroscale | QA Engineer | Remote ΓÇö Hiring Remotely in United States
 
+- [ ] https://boards.greenhouse.io/figma/jobs/6253961004?gh_jid=6253961004 | Figma | Technical Quality Specialist - Figma Weave (Tokyo, Japan) | Tokyo, Japan | posted: 2026-11-20
+- [ ] https://www.okta.com/company/careers/opportunity/8404661?gh_jid=8404661 | Okta | Staff Software Engineer in Test - Okta Secures AI Team | Toronto, ON, Canada | posted: 2026-11-20
+- [ ] https://careers.airbnb.com/positions/8259224?gh_jid=8259224 | Airbnb | Quality Assurance & Standards Manager | United States | posted: 2026-10-06
+- [ ] https://job-boards.greenhouse.io/checkr/jobs/8397000 | Checkr | Senior IT Identity Automation Engineer | San Francisco, California, United States | posted: 2026-11-20
+- [ ] https://jobs.ashbyhq.com/openai/5a693757-8c54-43a2-abd7-44ab598d4c6e | OpenAI | Manufacturing Quality Engineer, Data Center Modular Builds | US - Remote | posted: 2026-11-20
+- [ ] https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399981 | Peloton | Senior Product Quality Engineer | Woodinville, Washington | posted: 2026-11-20
+- [ ] https://job-boards.greenhouse.io/mesh/jobs/5480572008 | Mesh | Software Development Engineer in Test | Europe | posted: 2026-11-23
+- [ ] https://careers.hellofresh.com/global/en/job/8393712?gh_jid=8393712 | HelloFresh | Quality Assurance Manager | Goodyear, AZ, United States | posted: 2026-11-23
+- [ ] https://www.amazon.jobs/en/jobs/10611850/quality-assurance-engineer-ii-amz9803590 | Amazon.com Services LLC | Quality Assurance Engineer II - AMZ9803590 | Irvine, California, USA | posted: 2026-11-23
+- [ ] https://www.amazon.jobs/en/jobs/10610136/analyste-icqa-h-f-x-inventory-control-quality-assurance | Amazon France Logistique SAS | Analyste ICQA (H/F/X), Inventory Control Quality Assurance | Illiers-Combray, Centre-Val de Loire, FRA | posted: 2026-11-20
+- [ ] https://www.amazon.jobs/en/jobs/10610540/systems-automation-engineer-data-center-operations-business-automation-optimization-business-automation-optimization | Amazon Data Services, Inc. | Systems Automation Engineer, Data Center Operations - Business Automation & Optimization, Business Automation & Optimization | Herndon, Virginia, USA | posted: 2026-11-20
+- [ ] https://www.amazon.jobs/en/jobs/10609923/quality-assurance-engineer-amazon-leo-console | Amazon Kuiper Manufacturing Enterprises LLC | Quality Assurance Engineer, Amazon Leo Console | Redmond, Washington, USA | posted: 2026-11-20
+- [ ] https://www.amazon.jobs/en/jobs/10607632/software-development-manager-playback-quality-engineering-automation-prime-video | Amazon.com Services LLC | Software Development Manager, Playback Quality Engineering & Automation, Prime Video | Seattle, Washington, USA | posted: 2026-11-17
+- [ ] https://www.amazon.jobs/en/jobs/10610649/automation-engineer-rme | Amazon.com Services LLC | Automation Engineer, RME | Kent, Washington, USA | posted: 2026-11-20
+- [ ] https://www.amazon.jobs/en/jobs/10610933/software-dev-engineer-in-test-amazon-leo-payload | Amazon Kuiper Manufacturing Enterprises LLC | Software Dev Engineer in Test , Amazon Leo Payload | Redmond, Washington, USA | posted: 2026-11-21
+- [ ] https://www.amazon.jobs/en/jobs/10611245/customer-quality-engineering-specialist-hw-quality-and-relibility | Annapurna Labs Ltd. | Customer Quality Engineering Specialist, HW Quality and Relibility | Haifa, Haifa, ISR | posted: 2026-11-23
+
 ## Procesadas
 
 - [x] #017 | https://job-boards.greenhouse.io/machinifyinc/jobs/4111848009 | Machinify | Staff Automation Engineer QA | 4.6/5 | PDF ✅
