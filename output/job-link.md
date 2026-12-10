@@ -1,3 +1,9 @@
+## 2026-12-10 23:10 ET (scheduled scan — API + WebSearch, Playwright-verified)
+
+_(no new offers this run)_ — API scan (147 companies) and WebSearch (37 queries) both ran; 5 surviving WebSearch candidates after title/location filtering and dedup, but none could be liveness-verified: this session's network policy blocks outbound access to all job-board/ATS domains (confirmed 403 on direct fetch and on Playwright navigation), so `scan.mjs`'s API calls also returned 0 results. Logged as `skipped_expired`/`skipped_uncertain` in `data/scan-history.tsv`; none added to the pipeline. See the run summary for the 4 candidates that need a manual check.
+
+---
+
 ## 2026-12-03 15:00 ET (WebSearch scan)
 
 _(no new offers this run)_
