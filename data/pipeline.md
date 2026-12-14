@@ -1026,6 +1026,34 @@
 - [ ] https://www.amazon.jobs/en/jobs/10610933/software-dev-engineer-in-test-amazon-leo-payload | Amazon Kuiper Manufacturing Enterprises LLC | Software Dev Engineer in Test , Amazon Leo Payload | Redmond, Washington, USA | posted: 2026-11-21
 - [ ] https://www.amazon.jobs/en/jobs/10611245/customer-quality-engineering-specialist-hw-quality-and-relibility | Annapurna Labs Ltd. | Customer Quality Engineering Specialist, HW Quality and Relibility | Haifa, Haifa, ISR | posted: 2026-11-23
 
+- [ ] https://job-boards.greenhouse.io/scaleai/jobs/4758377005 | Scale AI | Senior Quality Software Engineer, Agentic Applications | San Francisco, CA | posted: 2026-12-01
+- [ ] https://careers.toasttab.com/jobs?gh_jid=8433890 | Toast | Supplier Quality Engineer | Taipei City, Taiwan | posted: 2026-12-03
+- [ ] https://www.amazon.jobs/en/jobs/10619832/sr-supplier-quality-manager-rivr | Amazon Innovation Center (Shenzhen) Company Limited Shanghai Branch | Sr Supplier Quality Manager, RIVR | Shanghai, CHN | posted: 2026-12-03
+- [ ] https://www.amazon.jobs/en/jobs/10619627/ml-kernel-performance-engineer-aws-neuron-annapurna-labs | Annapurna Labs (U.S.) Inc. | ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs | Cupertino, California, USA | posted: 2026-12-03
+- [ ] https://www.amazon.jobs/en/jobs/10617215/senior-advanced-manufacturing-test-engineer | Amazon.com Services LLC | Senior Advanced Manufacturing Test Engineer | Austin, Texas, USA | posted: 2026-11-30
+- [ ] https://www.amazon.jobs/en/jobs/10618991/sr-quality-manager-amazon-private-brands-supplier-qa-engr-tech | Amazon EU SARL (Germany Branch) | Sr. Quality Manager - Amazon Private Brands, (Supplier QA Engr - Tech) | Munich, Bavaria, DEU | posted: 2026-12-02
+- [ ] https://www.amazon.jobs/en/jobs/10620024/air-quality-engineer-dispersion-modeler-aws-environmental-air-quality-team | Amazon Data Services, Inc. | Air Quality Engineer, Dispersion Modeler, AWS Environmental, Air Quality Team | Seattle, Washington, USA | posted: 2026-12-03
+- [ ] https://www.amazon.jobs/en/jobs/10617987/manager-test-engineering-avionics-test-engineering | Amazon Kuiper Manufacturing Enterprises LLC | Manager, Test Engineering, Avionics Test Engineering | Redmond, Washington, USA | posted: 2026-12-01
+- [ ] https://www.amazon.jobs/en/jobs/10616538/sr-ate-test-engineer-amazon-leo | Amazon Kuiper Manufacturing Enterprises LLC | Sr ATE Test Engineer, Amazon Leo | Sunnyvale, California, USA | posted: 2026-11-30
+- [ ] https://www.amazon.jobs/en/jobs/10614058/continuous-improvement-manager-icqa-inventory-control-and-quality-assurance-icqa | Amazon Italia Logistica S.R.L. | Continuous Improvement Manager, ICQA (Inventory Control and Quality Assurance), ICQA | Rovigo, Veneto, ITA | posted: 2026-11-25
+- [ ] https://www.amazon.jobs/en/jobs/10613384/sdet-iii-amazon-leo-leo-customer-terminals-applications-networking-team | Amazon Kuiper Manufacturing Enterprises LLC | SDET III, Amazon Leo, Leo Customer Terminals Applications & Networking Team | Redmond, Washington, USA | posted: 2026-11-24
+- [ ] https://www.amazon.jobs/en/jobs/10614509/aml-qa-specialist-with-chinese-account-compliance-quality | Amazon Payments UK Limited | AML QA Specialist with Chinese, Account Compliance Quality | London, England, GBR | posted: 2026-11-26
+- [ ] https://www.amazon.jobs/en/jobs/10617529/field-quality-assurance-fqa | Amazon Japan G.K. | Field Quality Assurance, FQA | Tokyo, JPN | posted: 2026-12-01
+- [ ] https://www.amazon.jobs/en/jobs/10617904/sr-quality-manager-prime-air | Amazon.com Services LLC | Sr. Quality Manager, Prime Air | Seattle, Washington, USA | posted: 2026-12-01
+- [ ] https://www.amazon.jobs/en/jobs/10613030/quality-assurance-engineer-iii-amz10564110 | Amazon.com Services LLC | Quality Assurance Engineer III - AMZ10564110 | Irvine, California, USA | posted: 2026-11-24
+- [ ] https://www.amazon.jobs/en/jobs/10617883/nondestructive-testing-engineer-new-albany-services-team | Amazon Data Services, Inc. | Nondestructive Testing Engineer, New Albany Services Team | New Albany, Ohio, USA | posted: 2026-12-03
+- [ ] https://www.amazon.jobs/en/jobs/10616610/quality-manager-supplier-qa-tech-amazon-private-brands | Amazon.com Services LLC | Quality Manager - (Supplier QA - Tech), Amazon Private Brands | Seattle, Washington, USA | posted: 2026-11-30
+- [ ] https://www.amazon.jobs/en/jobs/10613625/quality-manager-amazon-private-brands-supplier-qa-engr-tech | Amazon EU SARL (UK Branch) | Quality Manager - Amazon Private Brands, (Supplier QA Engr - Tech) | London, England, GBR | posted: 2026-11-25
+
+- [ ] https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234 | Okta | Senior Software Development Engineer in Test | Bengaluru | posted: 2026-12-04
+- [ ] https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406 | Coinbase | Senior Software Engineer, Test Infrastructure | Remote - USA | posted: 2026-12-03
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/8373909 | Reddit | Engineering Manager, Reddit Perspectives | Remote - United States | posted: 2026-12-03
+- [ ] https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975 | Peloton | Field Quality Engineer III | New York, New York | posted: 2026-12-04
+- [ ] https://www.amazon.jobs/en/jobs/10620690/service-test-engineer-device-return-services | Amazon.com Services LLC | Service Test Engineer, Device Return Services | Sunnyvale, California, USA | posted: 2026-12-04
+- [ ] https://www.amazon.jobs/en/jobs/10619639/software-dev-engineer-in-test-conversational-shopping | Amazon Development Centre (London) Limited | Software Dev. Engineer in Test, Conversational shopping | London, England, GBR | posted: 2026-12-04
+- [ ] https://www.amazon.jobs/en/jobs/10620886/inventory-control-quality-assurance-specialist-tr-3pl-icqa-team | Amazon Turkey Operasyon Hizmetleri Limited Sirketi | Inventory Control & Quality Assurance Specialist, TR 3PL ICQA Team | Gebze, TUR | posted: 2026-12-04
+- [ ] https://www.amazon.jobs/en/jobs/10621273/in-service-quality-engineer-prime-air | Amazon.com Services LLC | In-Service Quality Engineer, Prime Air | Seattle, Washington, USA | posted: 2026-12-04
+
 ## Procesadas
 
 - [x] #017 | https://job-boards.greenhouse.io/machinifyinc/jobs/4111848009 | Machinify | Staff Automation Engineer QA | 4.6/5 | PDF ✅
